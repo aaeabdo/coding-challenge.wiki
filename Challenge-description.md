@@ -22,15 +22,16 @@ C will be between 1 and 999.
 P will be between 1 and 1000.
 
 Examples
-1)
-input:
+
+1) input:
 { scooters: [15, 10], C: 12,
 P: 5
 }
 expected output:
 { fleet_engineers: 3 }
-2)
-input:
+
+
+2) input:
 { scooters: [11, 15, 13], C: 9,
 P: 5
 }
