@@ -1,1 +1,1 @@
-Welcome to the bcg-coding-challenge wiki!
+Welcome to the coding-challenge wiki!
